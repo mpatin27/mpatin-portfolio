@@ -73,6 +73,8 @@ npm install
 npm run dev
 ```
 
+ATTENTION ! Si vous réutilisez ce projet, faites en sorte de modifier et d'adapter toutes les informations afin que tout convienne.
+
 ---
 
 ## 🔑 Configuration (.env)
